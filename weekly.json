@@ -4,15 +4,15 @@
     "percent_used": 0
   },
   "app": "Muse",
-  "percent_used": 0,
+  "percent_used": 1,
   "plan": "Free",
-  "remaining_percent": 100,
+  "remaining_percent": 99,
   "reset_at": "2026-12-09T01:22:00+08:00",
   "reset_text": "12月9日 01:22 重置",
   "resets_at": "2026-12-09T01:22:00+08:00",
   "subscribed": false,
-  "updated_at": "2026-12-02T08:42:48+08:00",
-  "usage_percent": 0,
-  "used_percent": 0,
-  "weekly_usage_percent": 0
+  "updated_at": "2026-12-03T08:42:43+08:00",
+  "usage_percent": 1,
+  "used_percent": 1,
+  "weekly_usage_percent": 1
 }
