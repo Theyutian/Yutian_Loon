@@ -8,7 +8,7 @@
   "app": "Muse",
   "balance_tokens": 30000000000,
   "extra_tokens": 30000000000,
-  "percent_used": 6,
+  "percent_used": 9,
   "permanent": {
     "left": 30000000000,
     "left_tokens": 30000000000,
@@ -38,10 +38,10 @@
   "permanent_total_tokens": 30000000000,
   "permanent_used_percent": 0,
   "plan": "Free",
-  "remaining_percent": 94,
+  "remaining_percent": 91,
   "resets_at": "2026-12-09T01:22:00+08:00",
-  "updated_at": "2026-12-05T08:42:46+08:00",
-  "usage_percent": 6,
-  "used_percent": 6,
-  "weekly_usage_percent": 6
+  "updated_at": "2026-12-06T08:42:29+08:00",
+  "usage_percent": 9,
+  "used_percent": 9,
+  "weekly_usage_percent": 9
 }
