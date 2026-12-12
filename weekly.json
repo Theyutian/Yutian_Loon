@@ -1,18 +1,18 @@
 {
   "additional_tokens": {
-    "percent_used": 0,
-    "left_label": "30B"
+    "left_label": "30B",
+    "percent_used": 0
   },
   "app": "Muse",
-  "percent_used": 3,
+  "percent_used": 7,
   "plan": "Free",
-  "remaining_percent": 97,
+  "remaining_percent": 93,
   "reset_at": "2026-12-16T07:54:00+08:00",
   "reset_text": "12月16日 07:54 重置",
   "resets_at": "2026-12-16T07:54:00+08:00",
   "subscribed": false,
-  "updated_at": "2026-12-11T08:42:31+08:00",
-  "usage_percent": 3,
-  "used_percent": 3,
-  "weekly_usage_percent": 3
+  "updated_at": "2026-12-12T08:42:42+08:00",
+  "usage_percent": 7,
+  "used_percent": 7,
+  "weekly_usage_percent": 7
 }
