@@ -6,10 +6,10 @@
 #!system = 
 #!system_version = 
 #!loon_version = 3.3.7(921)
-#!homepage = https://github.com/axtyet/Luminous/blob/main/sooyaabo/README.md
-#!icon = https://raw.githubusercontent.com/axtyet/Luminous/main/sooyaabo/Icon/App-Icon/Conflux.png
-#!date = 2025-12-16 20:00
-#!remark2 = 甜甜修复：原作者仓库 sooyaaabo/Loon 与镜像站 loon.103516.xyz 均已失效；图标与主页地址改指同一份文件的镜像仓库 axtyet/Luminous，脚本地址不变（huskydsb 原仓库仍可用）。
+#!homepage = https://github.com/axtyet/Luminous/blob/main/upstream/sooyaabo/README.md
+#!icon = https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/sooyaabo/Icon/App-Icon/Conflux.png
+#!date = 2026-12-28 10:45
+#!remark2 = 甜甜修复：原作者仓库 sooyaaabo/Loon 与镜像站 loon.103516.xyz 均已失效；图标与主页地址改指同一份文件的镜像仓库 axtyet/Luminous，脚本地址不变（huskydsb 原仓库仍可用）；2026-12-28 该镜像仓目录重构，图标与主页路径加 upstream/ 前缀。
 
 # 2025-01-31
 # https://github.com/huskydsb/Shadowrocket/blob/main/Sgmodule/%E6%B5%81%E5%AA%92%E4%BD%93%E8%A7%A3%E9%94%81%E6%B5%8B%E8%AF%95.module
