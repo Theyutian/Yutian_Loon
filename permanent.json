@@ -39,11 +39,11 @@
   "permanent_used_percent": 0,
   "plan": "Free",
   "remaining_percent": 100,
-  "reset_at": "2026-12-30T08:42:00+08:00",
-  "reset_text": "12月30日 08:42 重置",
-  "resets_at": "2026-12-30T08:42:00+08:00",
-  "updated_at": "2026-12-29T08:42:43+08:00",
+  "reset_at": "2027-01-06T08:42:00+08:00",
+  "reset_text": "1月6日 08:42 重置",
+  "resets_at": "2027-01-06T08:42:00+08:00",
+  "updated_at": "2026-12-30T13:12:00+08:00",
   "usage_percent": 0,
   "used_percent": 0,
-  "weekly_usage_percent": 39
+  "weekly_usage_percent": 0
 }
